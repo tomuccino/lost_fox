@@ -7,7 +7,7 @@ label ch01_branchA_01_police_morning:
     scene bg police vera_ofice_morning
     "Утро, кабинет детектива"
 
-    play sound "sfx/phone/phone_ring_two.mp3" 
+    play sound "sfx/phone/phone_ring_one.mp3" 
     pause 2.0
 
     show vera neutral at p_left_01
@@ -24,3 +24,5 @@ label ch01_branchA_01_police_morning:
 
     hide vera neutral
     hide ray neutral
+
+    jump ch01_branchA_02_crime_scene
