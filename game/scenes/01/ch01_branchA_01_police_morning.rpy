@@ -3,16 +3,17 @@ label ch01_branchA_01_police_morning:
     "Полицейский участок города Бобруйск"
     "Обычный утро, обычного дня"
 
+
     scene bg police vera_ofice_morning
     "Утро, кабинет детектива"
 
     play sound "sfx/phone/phone_ring_two.mp3" 
-    pause 4.0
+    pause 2.0
 
-    show vera neutral at left
+    show vera neutral at p_left_01
     vera "Детектив Вера Хольм, слушаю..."
 
-    show ray neutral at right
+    show ray neutral at p_right_01
     ray """
         Детектив, у нас новое ограбление в престижном районе города. Беритесь за расследование и выезжайте на место преступления. Криминалисты уже выехали
     
